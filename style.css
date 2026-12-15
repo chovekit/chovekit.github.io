@@ -1,0 +1,8 @@
+/* ChovekIT: warm greys, hairlines, system font, no trackers, no external assets. */
+:root{--bg:#F5F5F3;--card:#fff;--ink:#141413;--muted:#6E6E69;--line:rgba(20,20,19,.08)}
+@media (prefers-color-scheme:dark){:root{--bg:#0F0F0E;--card:#1A1A19;--ink:#F1F0EC;--muted:#9A9A94;--line:rgba(255,255,255,.08)}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Roboto,sans-serif}
+main{max-width:680px;margin:0 auto;padding:32px 16px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:28px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.muted{color:var(--muted)}a{color:inherit}
