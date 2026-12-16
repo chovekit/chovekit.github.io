@@ -2,5 +2,5 @@
 
 Plain HTML + one CSS file, no JavaScript, no trackers, no external assets.
 - index.html: ChovekIT app list + contact. One `<app>/privacy.html` per app (copy red-light/, edit text).
-- Not published yet. To host: push this folder to a GitHub repo and enable Pages (branch, folder /site or root),
+- Published 2026-12-15 to github.com/chovekit/chovekit.github.io (main, repo root = this folder) → https://chovekit.github.io. Token: /root/secrets/github-chovekit.token (Contents RW on that repo only). To update: copy site/ into a clone and push (see git history of this file).
   then put https://<user>.github.io/<repo>/<app>/privacy.html into Play Console → App content → Privacy policy.
