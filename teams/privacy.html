@@ -1,9 +1,10 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Team Generator: Privacy Policy</title><link rel="stylesheet" href="../style.css"></head>
-<body><main id="top">
+<body><main>
+<p style="text-align:right"><label class="muted" for="lang">Language / Lingua </label><select id="lang" aria-label="Language"><option value="en">English</option><option value="it">Italiano</option></select></p>
+<div data-lang="en">
 <h1>Team Generator: Privacy Policy</h1>
-<p class="muted"><a href="#it">Italiano ↓</a></p>
 <p class="muted">Last updated: 18 December 2026 · Published by ChovekIT</p>
 <h2>Data we collect</h2>
 <div class="card">Nothing unless you send feedback (see below). Team Generator does not collect, store on any server, or share any personal or usage data. It has no account, no analytics and no advertising SDK.</div>
@@ -21,8 +22,10 @@
 <div class="card">If this policy changes, the new version will be posted at this address with a new date.</div>
 <h2>Contact</h2>
 <div class="card"><a href="mailto:chovekit@gmail.com">chovekit@gmail.com</a></div>
-<h1 id="it">Team Generator: Informativa sulla privacy</h1>
-<p class="muted">Ultimo aggiornamento: 18 dicembre 2026 · Pubblicata da ChovekIT · <a href="#top">English ↑</a></p>
+</div>
+<div data-lang="it">
+<h1>Team Generator: Informativa sulla privacy</h1>
+<p class="muted">Ultimo aggiornamento: 18 dicembre 2026 · Pubblicata da ChovekIT</p>
 <h2>Dati che raccogliamo</h2>
 <div class="card">Nessuno, a meno che tu non invii un commento (vedi sotto). Team Generator non raccoglie, non conserva su alcun server e non condivide dati personali o di utilizzo. Non ha account, analisi né SDK pubblicitari.</div>
 <h2>Dati sul tuo dispositivo</h2>
@@ -39,5 +42,16 @@
 <div class="card">Se questa informativa cambia, la nuova versione sarà pubblicata a questo indirizzo con una nuova data.</div>
 <h2>Contatti</h2>
 <div class="card"><a href="mailto:chovekit@gmail.com">chovekit@gmail.com</a></div>
+</div>
 <p class="muted"><a href="../index.html">ChovekIT</a></p>
-</main></body></html>
+</main>
+<script>
+(function(){
+  var sel=document.getElementById('lang'), blocks=document.querySelectorAll('[data-lang]');
+  function show(l){ blocks.forEach(function(b){ b.style.display = b.getAttribute('data-lang')===l ? '' : 'none'; }); sel.value=l; document.documentElement.lang=l; try{localStorage.setItem('lang',l);}catch(e){} }
+  var q=(location.search.match(/[?&]lang=(en|it)/)||[])[1], saved; try{saved=localStorage.getItem('lang');}catch(e){}
+  show(q || saved || ((navigator.language||'en').slice(0,2)==='it' ? 'it' : 'en'));
+  sel.addEventListener('change', function(){ show(sel.value); });
+})();
+</script>
+</body></html>
